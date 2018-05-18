@@ -1,7 +1,7 @@
 # Welcome to the The Shop Guys D&D Wiki!
 
 ### Current Play Sessions
-[[Lost Mines Of Phandelver|dgb]]
+[[Lost Mines of Phandelver (character sheets)|Lost Mines Of Phandelver]]
 
 ### Resources
 * [How to play D&D 5e](http://www.wasd20.net/resources/beginners-guide-to-dd-5th-edition/)
