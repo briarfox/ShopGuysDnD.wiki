@@ -10,4 +10,4 @@ Please email me updated character sheets!
 
 ## Session Reports
 ### First Session 5/25/2018
-First game night, looking forward to it! Please bring Snacks/drinks. Please have a look over the resources on the [[Home]] page. There are crash course videos and the official D&D Basic Rules.
+First game night, looking forward to it! Please bring Snacks/drinks. Please have a look over the resources on the [[Home]] page. Go ahead and take a look at the character that you will be playing. Read your characters backstory and think about how you can role play as your character. 
