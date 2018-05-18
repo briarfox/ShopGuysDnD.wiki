@@ -8,6 +8,45 @@ Please email me updated character sheets!
 * [Hill Dwarf Cleric Gus Lvl 1](files/phandelver/characters/Cleric-Gus.pdf)
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Session Reports
 ### First Session 5/25/2018
 First game night, looking forward to it! Please bring Snacks/drinks. Please have a look over the resources on the [[Home]] page. Go ahead and take a look at the character that you will be playing. Read your characters backstory and think about how you can role play as your character. 
