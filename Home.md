@@ -3,9 +3,8 @@
 Use the sidebar to select the Campaign
 
 ### Current Play Sessions
-[[Lost-Mines-Of-Phandelver]]
+[[Lost-Mines-Of-Phandelver|Lost Mines of Phandelver]]
 
-[Phandelver](Lost-Mines-Of-Phandelver)
 
 ### General Discussions
 [Reddit/r/theshopguys](https://www.reddit.com/r/Theshopguys/) - You will need to request access
