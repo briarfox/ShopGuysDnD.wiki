@@ -1,13 +1,7 @@
-## Welcome to the The Shop Guys D&D Wiki!
-
-Use the sidebar to select the Campaign
+# Welcome to the The Shop Guys D&D Wiki!
 
 ### Current Play Sessions
 [[Lost Mines Of Phandelver]]
-
-
-### General Discussions
-[Reddit/r/theshopguys](https://www.reddit.com/r/Theshopguys/) - You will need to request access
 
 ### Resources
 * [How to play D&D 5e](http://www.wasd20.net/resources/beginners-guide-to-dd-5th-edition/)
