@@ -1,11 +1,11 @@
 Please email me updated character sheets!
 
 ### Character Sheets
-* [Adran Oakenheel Wizard Chris Lvl 1](files/phandelver/characters/AdranOakenheelWizardChris.pdf)
-* [Fighter Craig Lvl 1](files/phandelver/characters/Fighter-Craig.pdf)
-* [Fighter Kristin Lvl 1](files/phandelver/characters/Fighter-Kristin.pdf)
-* [Rogue Rob Lvl 1](files/phandelver/characters/Rogue-Rob.pdf)
-* [Cleric Gus Lvl 1](files/phandelver/characters/Cleric-Gus.pdf)
+* [Adran Oakenheel Elf Wizard Chris Lvl 1](files/phandelver/characters/AdranOakenheelWizardChris.pdf)
+* [Human Fighter Craig Lvl 1](files/phandelver/characters/Fighter-Craig.pdf)
+* [Human Fighter Kristin Lvl 1](files/phandelver/characters/Fighter-Kristin.pdf)
+* [Lightfoot Halfling Rogue Rob Lvl 1](files/phandelver/characters/Rogue-Rob.pdf)
+* [Hill Dwarf Cleric Gus Lvl 1](files/phandelver/characters/Cleric-Gus.pdf)
 
 
 ## Session Reports
