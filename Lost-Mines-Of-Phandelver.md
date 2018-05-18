@@ -1,5 +1,7 @@
 Please email me updated character sheets!
 
+[Session Reports](#Session-Reports)
+
 ### Character Sheets
 * [Adran Oakenheel Elf Wizard Chris Lvl 1](files/phandelver/characters/Wizard-Chris.pdf)
 * [Human Fighter Craig Lvl 1](files/phandelver/characters/Fighter-Craig.pdf)
