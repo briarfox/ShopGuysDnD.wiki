@@ -1,6 +1,6 @@
 Please email me updated character sheets!
 
-[Session Reports](#Session-Reports)
+[Session Reports](#session-reports)
 
 ### Character Sheets
 * [Adran Oakenheel Elf Wizard Chris Lvl 1](files/phandelver/characters/Wizard-Chris.pdf)
