@@ -1,3 +1,10 @@
-Welcome to the ShopGuysDnD wiki!
+##Welcome to the The Shop Guys D&D Wiki wiki!
 
-[Adran Wizard Chris](https://github.com/briarfox/ShopGuysDnD/blob/master/Characters/Adran%20Oakenheel%20Wizard%20Chris%20Character%20Sheet.pdf)
+Use the sidebar to select the Campaign
+
+### General Discussions
+[Reddit/r/theshopguys](https://www.reddit.com/r/Theshopguys/) - You will need to request access
+
+###Blank Forms
+* [Blank fillable Character Sheet](files/blank/Character-Sheets-Blank.pdf)
+
