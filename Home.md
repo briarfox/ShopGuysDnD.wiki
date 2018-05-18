@@ -3,7 +3,7 @@
 Use the sidebar to select the Campaign
 
 ### Current Play Sessions
-[[Lost-Mines-Of-Phandelver|Lost Mines of Phandelver]]
+[[Lost Mines Of Phandelver]]
 
 
 ### General Discussions
