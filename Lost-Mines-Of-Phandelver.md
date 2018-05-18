@@ -1,6 +1,10 @@
+Please email me updated character sheets!
+
 ### Character Sheets
-* [Adran Oakenheel-Wizard-Chris](files/phandelver/characters/AdranOakenheelWizardChris.pdf)
-* [TEST1](files/Character-Sheets-Blank.pdf)
+* [Adran Oakenheel Wizard Chris Lvl 1](files/phandelver/characters/AdranOakenheelWizardChris.pdf)
+* [Fighter Craig Lvl 1](files/phandelver/characters/fighter-craig.pdf)
+* [Fighter Kristin Lvl 1](files/phandelver/characters/fighter-kristin.pdf)
+* [Rogue Rob Lvl 1](files/phandelver/characters/rogue-rob.pdf)
 
 ## Session Reports
 ### First Session 5/25/2018
