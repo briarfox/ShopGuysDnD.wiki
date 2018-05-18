@@ -1,7 +1,7 @@
 Please email me updated character sheets!
 
 ### Character Sheets
-* [Adran Oakenheel Elf Wizard Chris Lvl 1](files/phandelver/characters/AdranOakenheelWizardChris.pdf)
+* [Adran Oakenheel Elf Wizard Chris Lvl 1](files/phandelver/characters/Wizard-Chris.pdf)
 * [Human Fighter Craig Lvl 1](files/phandelver/characters/Fighter-Craig.pdf)
 * [Human Fighter Kristin Lvl 1](files/phandelver/characters/Fighter-Kristin.pdf)
 * [Lightfoot Halfling Rogue Rob Lvl 1](files/phandelver/characters/Rogue-Rob.pdf)
